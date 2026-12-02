@@ -2,8 +2,9 @@
 
 ```
 Status:  Entwurf – nicht verbindlich, keine Rechtsberatung; Übernahme entscheidet Thomas
-Stand:   2026-11-30
-Anlass:  EXT-KG-ZEREYA-20261128-002 (Bauvorgabe) und EXT-KG-ZEREYA-20261128-001 (BFSG-Anwendungsbereich, offen)
+Version: 1.1
+Stand:   2026-12-02
+Anlass:  EXT-KG-ZEREYA-20261128-002 (Bauvorgabe) und EXT-KG-ZEREYA-20261128-001 (BFSG-Anwendungsbereich, entschieden 02.12.2026)
 Evidenz: kueper-knowledge-graph/research/candidates/RES-20260919-43549FCF.md (Research Candidate, nicht-kanonisch)
 ```
 
@@ -63,7 +64,8 @@ gleichwertige Annehmen-/Ablehnen-Optionen ohne Vorauswahl.
   ausreichende Kontraste, vollständige Tastaturbedienung mit sichtbarem Fokus, Alternativtexte,
   zugängliche Formulare.
 - Das ist eine **selbst gesetzte Qualitätsvorgabe**. Ob daraus zusätzlich eine Pflicht nach BFSG
-  wird, hängt am Vertriebsmodell (unten, EXT-KG-ZEREYA-20261128-001).
+  wird, hängt am Vertriebsmodell (unten, EXT-KG-ZEREYA-20261128-001; entschieden: kein Verkauf über
+  zereya.de, digitale Ausgaben nur über Drittplattformen).
 
 ## (e) Redaktioneller Bereich
 
@@ -71,10 +73,25 @@ Kommt ein journalistisch-redaktionell gestaltetes Angebot hinzu (etwa ein Blog m
 Zeitgeschehen oder Meinung), ist § 18 Abs. 2 MStV (benannter Verantwortlicher) **vor** dem Start
 gesondert zu prüfen.
 
-## Offen: BFSG-Anwendungsbereich (EXT-KG-ZEREYA-20261128-001)
+## Entschieden: BFSG-Anwendungsbereich (EXT-KG-ZEREYA-20261128-001)
 
-Die Pflichten nach BFSG/BFSGV hängen an zwei Angaben, die nur Thomas machen kann
-(Rückfrage in `external-tasks/parked/EXT-KG-ZEREYA-20261128-001.md`):
+**Entscheidung (Thomas, 02.12.2026):** Digitale Ausgaben der Zereya-Saga werden **nur über
+Drittplattformen** verkauft, **nicht über zereya.de**. zereya.de bleibt Informationsseite mit Links zu
+den Plattformen; es gibt dort keinen Shop, keinen Download gegen Entgelt und keinen Vertragsschluss.
+
+Folgen nach der Tabelle unten (Zeilen „kein Verkauf über zereya.de“ für die Website, „nur über Drittplattformen“ für den Vertrieb):
+
+- **zereya.de selbst:** keine auf einen Verbrauchervertrag gerichtete Dienstleistung, damit kein
+  E-Commerce-Tatbestand (§ 1 Abs. 3 Nr. 5 BFSG) auf der Website. Barrierefreiheit bleibt selbst gesetzte
+  Qualitätsvorgabe (d).
+- **Drittplattform-Vertrieb:** im Research Candidate nicht abschließend bewertet. Vor dem Start gesondert
+  prüfen, wer auf der jeweiligen Plattform Dienstleistungserbringer im Sinne des § 14 BFSG ist, und
+  insbesondere, ob für selbst gelieferte E-Book-Dateien die Anforderungen des § 18 BFSGV einzuhalten sind.
+- **Kleinstunternehmensfrage (§ 3 Abs. 3 BFSG):** für die Website derzeit nicht relevant. Sie wird erst
+  wieder relevant, falls digitale Ausgaben künftig direkt über zereya.de verkauft werden; dann ist auch die
+  offene Auslegungsfrage zu E-Books und § 3 Abs. 3 BFSG vor Verlass auf die Ausnahme zu prüfen.
+
+Entscheidungsgrundlage (Stand 30.11.2026):
 
 | Vertrieb digitaler Ausgaben | Unternehmensgröße | BFSG-Status (nach Research Candidate) |
 |---|---|---|
@@ -87,12 +104,17 @@ Vorbehalte: Die Abgrenzung „reine Informationsseite außerhalb des BFSG“ ist
 geklärt. EN 301 549 V4.1.1 (WCAG 2.2 AA) war am 28.11.2026 noch nicht im Amtsblatt zitiert; vor dem
 Launch den Stand prüfen.
 
+Revision: v1.1 (02.12.2026) – Abschnitt „Offen: BFSG-Anwendungsbereich“ nach Thomas' Entscheidung
+(Antwort c, nur Drittplattformen) in „Entschieden“ umgewandelt; Prüfliste angepasst.
+
 ## Prüfung vor dem Launch
 
 - [ ] Impressum aus `impressum-master.json` gerendert, in höchstens zwei Klicks erreichbar
 - [ ] Datenschutzerklärung aus der Legal Registry, Vermerk zu zereya.de dort verifiziert
 - [ ] keine Cookies, keine externen Schriften, kein Tracking, keine Dritt-Embeds (Netzwerk-Tab geprüft)
 - [ ] WCAG 2.2 AA je Komponente abgehakt
-- [ ] BFSG-Status entschieden (EXT-KG-ZEREYA-20261128-001)
+- [x] BFSG-Status entschieden (EXT-KG-ZEREYA-20261128-001: kein Verkauf über zereya.de, nur Drittplattformen)
+- [ ] Drittplattformen: Dienstleistungserbringer nach § 14 BFSG und § 18 BFSGV für gelieferte E-Book-Dateien geprüft
+- [ ] zereya.de enthält keinen Shop, keinen Download gegen Entgelt und keinen Vertragsschluss (sonst BFSG-Status neu prüfen)
 - [ ] bei redaktionellem Bereich § 18 Abs. 2 MStV geprüft
 - [ ] juristische Prüfung der Rechtstexte veranlasst
